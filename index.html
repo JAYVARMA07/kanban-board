@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Kanban Board</h1>
+
+        <div class="input-container">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter task title..."
+            >
+
+            <button onclick="addTask()">
+                Add Task
+            </button>
+
+        </div>
+
+        <div class="board">
+
+            <!-- Backlog -->
+            <div class="column backlog-column">
+                <h2>Backlog</h2>
+
+                <div
+                    id="backlog"
+                    class="task-list">
+                </div>
+            </div>
+
+            <!-- To Do -->
+            <div class="column todo-column">
+                <h2>To Do</h2>
+
+                <div
+                    id="todo"
+                    class="task-list">
+                </div>
+            </div>
+
+            <!-- Progress -->
+            <div class="column progress-column">
+                <h2>In Progress</h2>
+
+                <div
+                    id="progress"
+                    class="task-list">
+                </div>
+            </div>
+
+            <!-- Review -->
+            <div class="column review-column">
+                <h2>Review</h2>
+
+                <div
+                    id="review"
+                    class="task-list">
+                </div>
+            </div>
+
+            <!-- Done -->
+            <div class="column done-column">
+                <h2>Done</h2>
+
+                <div
+                    id="done"
+                    class="task-list">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
